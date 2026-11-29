@@ -4,6 +4,17 @@
   <img src="./assets/media/logo.svg" alt="Cannot load logo.svg! Something is blocking it, Devail?" width="80%">
 </p>
 
+**Current DF-SHE status: Archived.**
+*The research project has completed the most important parts of its analysis before development came to an end. The project also grew from tiny roots into a massive collection of tasks, making further development difficult for a single developer/owner.*
+
+*Its documentation and knowledge base remain incredible.*
+— **Creator**: Sou Devail
+ - *Closed*: November 29/2026.
+
+---
+
+---
+
 ### — *Distributed Fractal Sparse Hierarchical Engine*
 
 «“*What if resource degradation could become architectural and scientific progress?*”»
